@@ -1,0 +1,389 @@
+/* Chapter 14 in below */
+
+/* 01. Simple Selectors */
+
+/* p{
+  color: red;
+} */
+
+#simple-selector{
+  color: purple;
+}
+
+.simple-selectors{
+  color: aquamarine;
+}
+
+
+/* 02: Combinator Selectors */
+
+
+/* There are four different combinators in CSS:
+
+1.Descendant selector (space)
+2.Child selector (>)
+3.Adjacent sibling selector (+)
+4.General sibling selector (~) */
+
+
+.conbinator-selectors p span small{
+ color: red;
+}
+
+.conbinator-selectors > h1{
+ color: purple;
+}
+
+.conbinator-selectors + p {
+ color: blue;
+}
+
+.conbinator-selectors ~ small{
+ color: green;
+}
+
+
+/* 03. Pseudo-class Selectors */
+
+/* Anchor Pseudo-classes */
+
+
+
+/* Unvisited->Visited->Hover->Active, this css sequence should be maintained */
+
+ /* when unvisited */
+ a:link{
+  color:red;
+
+ }
+
+
+/*when visited  */
+ a:visited{
+  color: blue;
+ }
+
+ /* when hover */
+
+ a:hover{
+ color: yellow;
+ }
+
+ a:active{
+  color:chartreuse;
+ }
+
+ .highlight:hover {
+  /* html class and pseudo class selector  aivabe akotre likha jay just jevabe amra class likhe thaki */
+  color: red;
+}
+ 
+ /* Hover on <div> */
+
+.hover-effect{
+  width: 200px;
+  height: 200px;
+  background-color: purple;
+}
+
+.hover-effect:hover{
+  background-color: red;
+  color: green;
+  font-size: 40px;
+  text-align: center;  
+}
+
+/* Simple Tooltip Hover */
+
+
+.tool-tip{
+  background-color: coral;
+  display: none;
+  font-size: 30px;
+}
+
+.hover-here:hover p {
+  display: block;
+}
+
+
+
+.first-child{
+  border: 2px solid black;
+}
+
+p:first-child{
+  color: red;
+}
+
+
+.i-first-child{
+  border: 2px solid black;
+}
+
+i:first-child{
+  color: blueviolet;
+}
+
+p i:first-child{
+  color: red;
+}
+
+p:first-child i{
+  color: purple;
+}
+
+
+
+/* All CSS Pseudo Classes summary */
+
+
+/* 1 :root pseudo class */
+
+:root{
+  --font-color:purple;
+  --font-size:50px;
+}
+
+h3{
+  color: var(--font-color);
+}
+
+h4{
+  font-size: var(--font-size);
+}
+ 
+/*:target Pseudo-class */
+
+:target{
+  color: red;
+  background-color: purple;
+}
+
+
+/* Pseudo-class :checked */
+
+Input:checked{
+ width: 40px;
+ height: 40px;
+}
+
+/* Pseudo-class :enabled and :disabled and focus */
+
+input:enabled{
+  background-color: lightcyan;
+}
+input:disabled{
+  background-color: red;
+}
+
+input:focus{
+  background-color: purple;
+}
+
+/* :in-range and :out-of-range Pseudo-class */
+
+input:in-range{
+  background-color: green;
+ color:rgb(236, 240, 223);
+  font-size: 25px;
+}
+
+input:out-of-range{
+  background-color: red;
+  font-size: 15px;
+}
+
+/* Valid and Invalid Pseud-class */
+
+input:valid{
+  border: 5px solid rgb(17, 0, 128);
+  background-color: green;
+}
+
+input:invalid{
+  border: 5px solid rgb(64, 18, 18);
+  background-color: red;
+}
+
+/* Optional and Required Pseudo-class */
+
+input:optional{
+  background-color: rebeccapurple;
+
+}
+input:required{
+  background-color: navajowhite;
+}
+
+/* Read-only and Read-write Pseudo-class */
+
+input:read-only{
+  background-color: navajowhite;
+}
+
+input:read-write{
+  background-color: blue;
+}
+
+/* Empty Pseudo-class */
+
+#para:empty{
+  height: 2rem;
+  background-color: red;
+}
+
+/* First-child and Last-child Pseudo-class */
+
+span:first-child{
+  color: blue;
+}
+ 
+
+small:last-child{
+  background-color: rgb(128, 55, 0);
+}
+
+
+/* First-of-type and Last-of-type Pseudo-class */
+
+p:first-of-type{
+  color: red;
+}
+
+p:last-of-type{
+  color: tomato;
+}
+
+/* :lang pseudo class */
+
+p:lang(eng){
+  background-color: red;
+  color: aliceblue;
+  font-size: 40px;
+}
+
+
+/* :not Pseudo-class */
+
+
+/* :not(p){
+  color: red;
+} */
+
+
+
+/* :nth-child() Pseudo-class */
+
+
+p:nth-child(4){
+  background-color: red;
+}
+
+small:nth-last-child(4){
+background-color: yellow;
+}
+
+/* nth-of-type() / nth-of-last-type()  Pseudo-class */
+
+p:nth-of-type(3){
+  background-color: lightblue;
+}
+
+small:nth-last-of-type(1){
+  background-color: red;
+}
+
+:nth-of-type(2){
+  font-size: 30px;
+}
+
+p:nth-last-of-type(3){
+  background-color: darkblue;
+}
+
+/* only-of-type/ only-child pseudo class are same  */
+
+P:only-of-type{
+  background-color:green;
+}
+
+P:only-child{
+  background-color: blueviolet;
+}
+
+/* :lang(language) */
+
+
+
+/* 04. All CSS Pseudo Elements */
+
+
+
+
+.pseudo-parent::after{
+  content:"ABC";
+  font-size: 50px;
+}
+.pseudo-parent::before{
+  content: "abc";
+  color: darkblue;
+
+}
+
+.p::first-letter{
+  color: blue;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.p::first-line{
+  font-style: italic;
+  font-variant: small-caps;
+}
+
+.p::selection{
+  /* when we select a area of line. */
+  background-color: purple;
+}
+
+::marker{
+  color:red;
+}
+
+
+
+/* 05. Attribute Selectors */
+
+
+/* just attribute */
+
+/* [class]{
+  opacity: 0.6;
+} */
+
+/* attrubute + value */
+
+/* [class=codjogot]{
+border-radius: 50%;
+} */
+
+/* [alt^=codjogo]{
+select from firt latter
+  border-radius: 20px;
+} */
+
+/* [alt$=atform] {
+select from last latter
+  border-radius: 20px;
+} */
+
+/* [alt*=platfo]{
+substring/ a secuance of carecter
+  border-radius: 50%;
+} */
+
+[alt~=programing]{
+  /* need a specific word */
+  border-radius: 50%;
+}

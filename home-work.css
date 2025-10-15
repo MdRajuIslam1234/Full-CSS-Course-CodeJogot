@@ -1,0 +1,169 @@
+
+
+/* tranform example */
+
+.box{
+  width: 100px;
+  height: 100px;
+  background-color: tomato;
+  margin: 10px 30px;
+  text-align: center;
+  line-height: 100px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  transition: all 1s ease;
+}
+
+.div1:hover{
+  transform: translate(40px,40px);
+  background-color: aqua;
+}
+.div2:hover{
+  transform: rotate(50deg);
+  background-color:purple;
+}
+.div3:hover{
+  transform: scale(1.5);
+  background-color: green;
+}
+.div4:hover{
+  transform: skew(30deg);
+  background-color:darkgoldenrod;
+}
+
+
+
+
+/* 3D Cube Example */
+
+
+.scene{
+  width: 200px;
+  height: 200px;
+  perspective: 600px;
+  margin: 40px 300px;
+}
+
+
+.cube{
+  width:100% ;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  animation: animatess 8s infinite linear;
+}
+
+.face{
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  text-align: center;
+  line-height: 200px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  border: 2px solid black;
+  backface-visibility: hidden;
+}
+
+
+.fronts{
+  background-color: lightskyblue;
+  transform: rotateY(0deg) translatez(100px);
+}
+
+.backs{
+  background-color: beige;
+  transform: rotatey(180deg) translateZ(100px);
+}
+
+.rights{
+  background-color: tomato;
+  transform:rotateY(90deg) translatez(100px) ;
+}
+
+.lefts{
+  background-color: darkblue;
+  transform: rotatey(-90deg) translatez(100px);
+}
+
+.tops{
+  background-color: darkmagenta;
+  transform:rotateX(90deg) translatez(100px);
+}
+.bottoms{
+  background-color: bisque;
+  transform:rotateX(-90deg) translatez(100px);
+}
+
+
+
+@keyframes animatess{
+  0%{transform: rotatex(0) rotateY(0);}
+  25%{transform: rotateX(90deg) rotateY(90deg);}
+  50%{transform: rotatex(180deg) rotateY(180deg);}
+  75%{transform: rotatex(270deg) rotateY(270deg);}
+  100%{transform: rotatex(360deg) rotateY(360deg);}
+}
+
+
+
+
+/* Animation example */
+
+.animations{
+  width: 100px;
+  height: 100px;
+  display:grid;
+  align-items: center;
+  margin: 100px 30px;
+  animation-name: animations;
+  animation-iteration-count: infinite;
+  animation-duration: 2s;
+}
+
+
+
+@keyframes animations{
+  0%{
+    background-color: red;
+  }
+
+  50%{
+    background-color: blue;
+  }
+
+  100%{
+    background-color: red;
+  }
+}
+
+.circles{
+width: 50px;
+height: 50px;
+border-radius: 50%;
+position: relative;
+background-color:darkgoldenrod ;
+animation-name: circles;
+animation-timing-function: ease;
+animation-duration:2s;
+animation-iteration-count: infinite;
+}
+
+
+
+
+@keyframes circles{
+  0%{
+    bottom:0;
+  }
+
+  50%{
+    bottom: 90px;
+  }
+
+  100%{
+    bottom:0;
+  }
+}

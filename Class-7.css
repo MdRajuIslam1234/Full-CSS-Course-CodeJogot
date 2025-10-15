@@ -1,0 +1,573 @@
+
+/* chapter 9 in below */
+
+/* All Display Property */
+
+
+ /* display inline, flex ,and grid */
+.container{
+  width: 400px;
+  height: 400px;
+background-color:#574b90 ;
+ /* display: flex; */
+ /* display: none; */
+ /* visibility: hidden; */
+  display: grid;
+}
+.content{
+  width: 50px;
+  height: 50px;
+  margin: 2px;
+  background-color: #c44561;
+  /* display: inline; */
+  /* display: inline-block; */
+  /* display: none; */
+}
+
+
+/* Chapter 10 in below */
+
+/* max-width and min width */
+
+.container2{
+  background-color: aquamarine;
+  margin: 20px auto;
+  height: 400px;
+max-width: 1000px;
+min-width:500px;
+}
+
+/* max height and min height */
+
+.container3{
+  background-color: #c44561;
+  /* max-height: 800px; */
+min-height: 300px;
+max-height: 400px;
+overflow: auto;
+}
+
+.content3{
+width: 50px;
+height: 40px;
+background-color: #574b90;
+margin: 5px;
+}
+
+
+/* chapter 11 in below */
+
+
+
+  *{
+    margin: 10px auto;
+  }
+
+  /* CSS Position property*/
+
+.static{
+  background-color: #c44561;
+  position: static;
+  /* default      top, bottom and so on, properties will not work when we apply static value */
+
+}
+
+
+.relative{
+  width: 100px;
+  background-color: #574b90;
+  position: relative;
+ left: 100px;
+  
+ /* this is onedirection property */
+}
+
+.container-absolute{
+  position: relative;
+  width: 600px;
+  height: 400px;
+  background-color: aqua;
+}
+
+.absolute{
+  width: 100px;
+  height: 100px;
+  background-color: bisque;
+  position: absolute;
+  top:20px;
+right: 100px;
+}
+
+.fixed-container{
+  position: relative;
+}
+
+.fixed{
+  background-color: red;
+  width: 100px;
+  position: fixed;
+  top: 50px;
+  right: 10px;
+}
+
+.sticky{
+ background-color: antiquewhite;
+ position:sticky;
+ bottom: 10px;
+ 
+}
+
+
+
+/* CSS Z-index Property */
+
+.z-index-container{
+  width: 500px;
+  height: 400px;
+  background-color: #574b90;
+  position: relative;
+}
+
+.z-inedex1{
+  width: 150px;
+  height: 150px;
+  background-color: rgb(255, 0, 60);
+  border: 2px solid green;
+  position: absolute;
+z-index:5;
+}
+
+.z-inedex2{
+  width: 150px;
+  height: 150px;
+  background-color: rgb(0, 255, 51);
+  border: 2px solid green;
+  position:absolute;
+   top: 10px;
+  left: 15px;
+  z-index: 7;
+}
+
+/* CSS Over flow property */
+
+
+.overflow-container{
+  width: 500px;
+  height: 400px;
+  background-color: purple;
+  overflow: auto;
+  overflow:hidden;
+  overflow: visible;
+   overflow:scroll;
+} 
+
+.overflow{
+  width: 150px;
+  height: 150px;
+  background-color: rgb(255, 0, 60);
+  border: 2px solid green;
+}
+
+
+/* Chapter 12 in below */
+
+
+ /* CSS float property */
+
+
+#float-property{
+  width: 300px;
+  height: 250px;
+  margin: 6px ;
+ float: left;
+}
+
+*{
+  margin: 5px;
+}
+
+.float-container{
+  max-width: 700px;
+  height:400px;
+  background-color: aquamarine;
+  border: 2px solid red;
+}
+ 
+
+
+
+.float1{
+  background-color: blue;
+  width: 100px;
+  height: 100px;
+ float: left;
+}
+
+.float2{
+  background-color: rgb(255, 0, 64);
+  width: 100px;
+  height: 100px;
+ float: left;
+}
+
+.float3{
+  background-color: rgb(0, 255, 60);
+  width: 100px;
+  height: 100px;
+ float: left;
+}
+
+.float4{
+  background-color: rgb(255, 166, 0);
+  width: 100px;
+  height: 100px;
+ float: left;
+}
+
+.float5{
+  background-color: rgb(179, 30, 87);
+  width: 100px;
+  height: 100px;
+  /* clear property */
+  /* clear:left; */
+  clear:both;
+}
+
+
+
+.float-container2{
+  outline: 3px solid teal;
+  outline-offset: 6px;
+  background-color: #574b90;
+  width: 600px;
+  height: 400px;
+}
+
+.float-child{
+  width: 100px;
+  height: 70px;
+  background-color: #c44561;
+  float: left;
+  text-align: center;
+}
+
+/* Clearfix Hack */
+
+.clear-hack-container1{
+ height: 100px;
+ border: 2px solid violet;
+}
+
+#image1{
+  float: right;
+}
+
+.clear-hack-container2{
+ border: 2px solid violet;
+  overflow: auto;
+}
+
+#image2{
+  float: right;
+}
+
+
+.clear-hack-container3{
+  border: 2px solid violet;
+  padding: 5px;
+}
+
+#image3{
+  float: right;
+}
+
+.clear-hack-container3::after{
+  content: "";
+  clear: both;
+  display: table;
+}
+
+
+/* CSS Display Property */
+
+
+#display_properties{
+  width: 80px;
+  height: 30px;
+  background-color: #574b90;
+  display: inline-block;
+  display:block;
+}
+
+/* CSS Alignment of Elements, Texts and Images */
+
+
+/* How to Horizontally Center A Block Element
+There are several ways: */
+
+.way1{
+  width: 100px;
+  height: 100px;
+  background-color: #c44561;
+  margin: 0 auto;
+}
+
+.way2{
+  height: 200px;
+  background-color: #574b90;
+ display: flex;
+ justify-content: center;
+}
+
+#way2{
+  width: 100px;
+  height: 90px;
+  background-color: blueviolet;
+}
+
+.way3{
+  background-color: #c44561;
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%);
+ 
+}
+
+
+.way4{
+  text-align: center;
+}
+
+#way4{
+  background-color: tomato;
+  width: 100px;
+  height: 100px;
+  display: inline-block;
+}
+
+/* How to Horizontally & Vertically Center A Block Element
+There are several ways: */
+
+
+.way11{
+  width: 400px;
+  height: 400px;
+  background-color: antiquewhite;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+#way11{ 
+  background-color: rgb(80, 255, 71);
+  width: 100px;
+  height: 100px;
+}
+
+.way22{
+  border: 2px solid black;
+height: 100vh;
+display: grid;
+place-items:center;
+}
+
+#way22{
+  background-color: rgb(89, 71, 255);
+  width: 100px;
+  height: 100px;
+}
+
+.way33{
+background-color: rgb(166, 46, 25);
+  width: 500px;
+  height: 400px;
+  position:relative;
+}
+
+#way33{
+  background-color: tomato;
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* How to Center Texts Inside An Element */
+
+#text-center{
+  text-align: center;
+}
+
+/* How to Center an Image */
+
+#fast-of-all-make-it-block-element{
+ 
+  display:block;
+  margin: 0 auto;
+} 
+
+
+/* chapter 13 in below */
+
+
+#to-vertically-align{
+  width: 100px;
+  height: 100px; 
+  background-color: #574b90;
+ /* text-align: center;
+ line-height: 100px; */
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+
+/* Flexbox Elements */
+
+/* flex direction, flex wrap and sorthand flex flow property */
+
+.flex-container{
+width: 500px;
+min-height: 200px;
+background-color: tomato;
+display: flex;
+/* flex-direction: column;
+flex-direction: column-reverse; */
+flex-direction: row;
+flex-wrap: wrap-reverse;
+/* sort-property of both direction and wrap */
+flex-flow:column nowrap;
+}
+
+.flex-items{
+  width: 90px;
+height: 70px;
+background-color:green;
+border-radius: 5px;
+text-align: center;
+font-size: 2rem;
+}
+
+
+
+/* Justify Content Property in Flex */
+
+.justify-content-property{
+  height: 200px;
+  border: 2px solid black;
+  background-color: navy;
+display: flex;
+/* justify-content:stretch; / aita dile child ar height deuya jabe na.*/
+justify-content: center;
+
+}
+
+.flex-itemss{
+  width: 90px;
+  height: 90px;
+background-color:red;
+border-radius: 5px;
+text-align: center;
+font-size: 2rem;
+}
+
+
+/* ALIGN ITEMS Property in Flex */
+
+
+.align-items-property{
+  height:500px;
+  border: 2px solid black;
+  background-color:tomato;
+  display: flex;
+   align-items:flex-end;
+   align-items: baseline; 
+  
+}
+
+.align-itemsss{
+  width: 90px;
+  height: 90px;
+background-color:red;
+border-radius: 5px;
+text-align: center;
+font-size: 1rem;
+}
+
+
+.baseline-test1{
+ margin-top: 20px;
+ font-size: 45px;
+}
+.baseline-test2{
+ margin-top: 40px;
+ font-size: 15px;
+}
+
+
+/* কিছু গুরুত্বপূর্ণ Flex Items Property */
+
+.Only-items-property{
+  /* flex basis property */
+  flex-basis: 600px;
+  height: 500px;
+  background-color: rebeccapurple;
+  border: 2px solid gray;
+  display: flex;
+ flex-flow: row nowrap;
+
+}
+
+.Only-items {
+  width: 80px;
+  height: 80px;
+  background-color: #c44561;
+  min-width: 60px;
+ flex-grow: 1;
+ flex-shrink:1;
+ flex-basis: 60px;
+  /* sorthand of flex grow & shrink & basis property  */
+  flex: 1 1 200px; 
+
+  }
+
+
+/* order property and flex grow property */
+/* 
+.two{
+  order:1;
+  flex-grow: 9;
+}
+.one{
+  order:1;
+  flex-grow: 18;
+} */
+
+
+
+/* align-content property */
+
+.align-contentss{
+  width: 500px;
+  height: 500px;
+  background-color: red;
+  display: flex;
+  flex-wrap: wrap;
+  /* align-items: center; */
+  align-content:center;
+}
+
+.child-content{
+  width: 100px;
+ height: 100px;
+  background-color: palegoldenrod;
+}
+
+/* align self property */
+
+/* .align-self{
+align-self:center;
+} */

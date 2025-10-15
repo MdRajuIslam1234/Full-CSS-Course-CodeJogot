@@ -1,0 +1,161 @@
+*{
+ margin: 0;
+ box-sizing: border-box;
+}
+
+body{
+  background-color: #3B4664;
+  display: flex;
+  flex-direction: column;
+  margin-top: 55px;
+  justify-content: center;
+  align-items: center;
+}
+
+.Calapp{
+  width: 360px;
+}
+
+
+.navigation{
+color: white;
+}
+
+ul{
+  display: flex;
+  margin: 0;
+  padding: 5px;
+  justify-content: space-between;
+  align-items: flex-end;
+
+}
+
+li{
+  list-style: none;
+}
+
+a{
+  /* all:unset; */
+  text-decoration: none;
+  color: white;
+}
+
+li p {
+  display: flex;
+  justify-content: space-around;
+  width: 54px;
+}
+
+ul>li:first-child{
+  margin-right: auto;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+ul>li:nth-child(2){
+  margin-right: 15px;
+  font-size:14px;
+  font-weight: bold;
+}
+
+ul>li:nth-child(3){
+  margin-right: -3px;
+}
+
+.toggle-bar{
+  width: 54px;
+  height: 20px;
+  background-color: #242C47;
+  position: relative;
+  border-radius: 15px;
+  cursor:pointer;
+  display: flex;
+  justify-content: space-between;
+}
+
+input[name=position]{
+display: none;
+}
+
+.circle{
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background-color: #CB422F;
+  left: 4px;
+  top: 50%;
+  transform:translateY(-50%);
+  border-radius: 50%;
+}
+
+/*label{
+aita diyeo toogle bar ar height deuya jaito.
+  width: 15px;
+  height: 15px;
+} */
+
+.toggle-bar,p{
+  margin-right: -2px;
+}
+
+
+#output{
+  width: 100%;
+  height: 80px;
+  background-color: #181F32;
+  color: white;
+  font-size: 35px;
+  text-align: right;
+  padding: 15px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+
+.keypad{
+  width: 100%;
+  margin-top: 10px;
+  background-color: #252D44;
+ padding: 12px;
+ border-radius: 5px;
+}
+
+.button-line{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+ 
+}
+
+.button{
+  background-color: #EAE3DB;
+  flex-grow: 1;
+  margin: 8px;
+  width: 30px;
+ height: 40px;
+ border-radius: 4px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ font-size: 22px;
+ font-weight: bold;
+}
+
+.button:hover{
+  background-color:#3B4664;
+  color: white;
+}
+
+.keypad .button-line:last-child .button:nth-child(2){
+  background-color: #D13F30;
+}
+
+.button-line:last-child .button:nth-child(1){
+  background-color: #647299;
+}
+
+.button-line:first-child .button:nth-child(4){
+  background-color: #647299;
+}

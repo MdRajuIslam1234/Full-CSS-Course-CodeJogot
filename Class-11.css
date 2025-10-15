@@ -1,0 +1,495 @@
+
+
+/* Concept of chapter 21 */
+
+
+ body{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+/* concept of transition property extra topic */
+
+
+.div-transi{
+width: 100px;
+height: 100px;
+background-color: red;
+}
+
+.div-transi:hover{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: darkblue;
+   transition: all 2s ease-in-out;
+}
+
+
+/* CSS Gradients in below */
+
+
+
+
+ /* 1.Linear Gradients */
+
+
+/* Syntax of Linear Gradients:
+background-image: linear-gradient(direction, color-stop1, color-stop2, ...); */
+
+.box{
+  width: 300px;
+  height: 300px;
+  border: 2px solid blueviolet;
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+/* Direction - Top to Bottom (this is default )*/
+
+
+.div1{
+  background-image: linear-gradient(red, yellow);
+}
+
+
+
+/* Direction - top left to bottom right */
+
+.div2{
+  background-image: linear-gradient(to bottom right, red, yellow);
+}
+
+
+.div3{
+  
+  /* background-image: linear-gradient(to top left, red,yellow); */
+  background-image: repeating-linear-gradient(40deg, rgba(0,0, 255,0.1) 20px, green 50px , yellow 20px);
+}
+
+
+.div4{
+background-image:repeating-linear-gradient(45deg, red 10%, blue 20%, green 30%)
+}
+
+
+
+
+
+
+/* 2. Radial Gradients */
+
+
+
+.radial-grad1{
+  width: 500px;
+  height: 300px;
+  border: 2px solid black;
+ background-image:radial-gradient(circle, red 30%, green 30%);
+ background-image:radial-gradient(closest-side, red 30%, green 30%)
+}
+.radial-grad2{
+  width: 500px;
+  height: 300px;
+  border: 2px solid black;
+  /* default */
+background-image: radial-gradient( ellipse, red, yellow,green);
+}
+.radial-grad3{
+  width: 500px;
+  height: 300px;
+  border: 2px solid black;
+ /* background-image: radial-gradient(at 30% 50% ,red, yellow, green); */
+
+ /* background-image: radial-gradient( closest-side at 30% 70% ,red, yellow, green); */
+ /* background-image: radial-gradient( farthest-corner at 30% 70% ,red, yellow, green); */
+  /* background-image: repeating-radial-gradient( farthest-corner at 30% 70% ,red, yellow 5%, green 15%); */
+  /* background-image: radial-gradient(rgba(255,0,0,1), rgba(255,0,0,0)); */
+  background-image: radial-gradient(at 50% 100%, rgba(255,0,0,0.5), rgba(47,0,0,0)), 
+  radial-gradient(at 100% 50%, rgba(255,0,0,0.5), rgba( 255,0,0,0)),
+  radial-gradient(at top center,  green,yellow) ;
+  /* border-radius: 50%; */
+}
+
+
+
+
+/* 3. Conic Gradients */
+
+
+
+/* Conic Gradient Syntax
+background-image: conic-gradient(
+  [from angle] [at position,
+  ] color [degree],
+  color [degree],
+  ...
+); */
+
+
+
+
+
+.conic-grad{
+  width: 300px;
+  height: 300px;
+  border: 2px solid black;
+ /* background-image: conic-gradient(red, yellow,green); */
+ /* background-image: conic-gradient(red, yellow,green,red); */
+ /* background-image: conic-gradient(from 45deg,red,yellow,green); */
+/* background-image: conic-gradient(at 60% 40%, red, yellow, Green); */
+/* background-image: conic-gradient(from 90deg at 60% 40%, red ,yellow ,green); */
+/* background-image: conic-gradient(red 45deg, yellow 190deg,green 300deg); */
+/* background-image: conic-gradient(red 45deg , yellow 45deg 90deg,green 90deg 135deg, blue 135deg 180deg, tomato 180deg 225deg,darkblue 225deg 270deg, purple 270deg 315deg,
+  violet 315deg 360deg); */
+  background-image: repeating-conic-gradient(red 20deg, yellow 30deg 35deg);
+ border-radius: 50%;
+ /* background-size: 20px 20px; */
+
+}
+
+
+
+
+
+/* Chapter 22 in Below/CSS 2D and 3D transform */
+
+
+/* CSS 2D transform property*/
+
+.twoD-parent{
+ width: 200px;
+ height: 200px;
+ background-color:lightpink;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+
+.twoD-child{
+  width: 100px;
+  height: 100px;
+  background-color: darkblue;
+  text-align: center;
+  line-height: 100px;
+  color: white;
+  font-weight: bold;
+  transition: all 1s ease;
+
+  /* aigula amra aikhaneu use korte pari but normally aigula hover effect a deuya hoy*/
+
+  /* transform: translate(50px,40px); */
+  /* transform: scale(2); */
+  /* transform: rotate(-45deg); */
+  /* transform:skew(45deg); */
+  /* sorthand */
+  /* transform: matrix(1,4,5,2,50,100); */
+}
+
+
+.twoDstyle:hover{
+/* transform: translate(50px,100px); */
+/* transform: translatey(50px); */
+/* transform: scale(2, 3); */
+/* transform: scaley(2); */
+/* transform: rotate(-45deg); */
+/* transform: skew(35deg); */
+/* transform: skew(35deg, 45deg); */
+
+/*sorthand/ matrix() method হলো একসাথে 6 টা Parameters নেয়। অর্থাৎ matrix(scaleX(), skewY(), skewX(), scaleY(), translateX(), translateY()*/
+
+transform: matrix(1.5,-0.3,0.2,2,70,100);
+}
+
+
+
+/* CSS 3D transform property */
+
+
+
+.threeD-parent{
+ width: 200px;
+ height: 200px;
+ background-color:skyblue;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ perspective: 600px;
+ perspective-origin: left bottom;
+ /* transform-style: preserve-3d; */
+}
+
+.threeD-parent:hover{
+/* for transform style property */
+  transform: translatez(3000px);
+}
+ 
+.threeD-child{
+  width: 150px;
+  height: 150px;
+  background-color: tomato;
+  text-align: center;
+  line-height: 150px;
+  color: white;
+  font-weight: bold;
+  transition: all 0.5s ease-in-out;
+  transform-origin: left center;
+/* backface-visibility: hidden; */
+}
+
+.threeD-child:hover{
+  /* transform: rotatex(40deg); */
+  /* transform: rotatey(40deg); */
+  /* transform: rotatez(40deg); */
+  transform: rotatey(-160deg);
+  /* transform: translatez(80px); */
+  /* transform: scalez(5) rotateX(80deg); */
+
+}
+
+
+
+
+
+/* Chapter 23 in below/ CSS Animations */
+
+
+
+.animations{
+  width: 100px;
+  height: 100px;
+  background-color: turquoise;
+  animation-name: whatever;
+  animation-duration: 8s;
+  animation-timing-function: ease;
+  animation-delay: 1s;
+  animation-iteration-count: infinite;
+  animation-direction:reverse;
+  animation-fill-mode: backwards;
+  position: relative;
+   /* sorthand property */
+  animation: whatever 3s ease 1s infinite reverse backwards ;
+
+}
+
+
+@keyframes whatever{
+  0%{
+    top: 0;
+  }
+  50%{
+    background-color: yellow;
+    top:100px;
+    transform: scale(1.3);
+  }
+  75%{
+    transform: rotate(350deg);
+    background-color: tomato;
+  }
+  100%{
+    top: 0;
+  }
+}
+
+
+
+
+
+
+/* ali hossain vaiyer extra class */
+
+
+/* CSS Transition property */
+
+
+.transition{
+  width: 100px;
+  height: 100px;
+  background-color: aqua;
+  border:5px solid red;
+  margin-top: 20px;
+  /* transition: width 0.5s, height 3s, border 4s; */
+  transition-timing-function: ease;
+  transition-timing-function: linear; 
+  transition-timing-function: ease-in-out;
+  transition-delay: 1s;
+  transition-duration: 5s;
+  /* sorthand property */
+  transition: 4s;
+}
+
+.transition:hover{
+  width: 300px;
+  height: 280px;
+  border: 8px solid green;
+}
+
+
+a{
+  font-size: 30px;
+  font-weight: bold;
+  color: red;
+  transition: 2s;
+}
+
+a:hover{
+  color: blue;
+}
+
+
+
+/* CSS Transform property */
+
+
+.transform-parent{
+  width: 200px;
+  height: 150px;
+  background-color:green;
+}
+
+.transform{
+  width: 100px;
+  height: 100px;
+  background-color: purple;
+  border: 5px solid tomato;
+  transition: all 0.5s ease-in-out;
+  /* transform: translate(100px,400px); */
+}
+
+.transform:hover{
+ /* transform: translate(100px, 50px); */
+ /* transform:rotatey(-180deg) ; */
+ /* transform:scale(1.5,2) ; */
+ transform: skew(40deg);
+}
+
+
+
+
+/* CSS Animation Property */
+
+.animation-parent{
+  width:200px;
+  height: 150px;
+  background-color: tomato;
+}
+
+.animation{
+  width: 100px;
+  height: 100px;
+  background-color: darkorchid;
+  border: 4px solid blueviolet;
+  animation-name: rjislam;
+  animation-duration: 8s;
+  animation-delay: 1s;
+  animation-iteration-count:infinite;
+  animation-timing-function: ease;
+  animation-fill-mode: both;
+
+}
+
+/* @keyframes islam {
+  from{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+  }
+
+  to{
+    background-color: red;
+    width: 200px;
+    height: 200px;
+  }
+} */
+
+
+@keyframes rjislam{
+ 0%{
+  background-color: blue;
+  width: 100px;
+  height: 100px;
+ }
+ 25%{
+  background-color: violet;
+  width: 200px;
+  height: 100px;
+ }
+ 50%{
+  background-color: green;
+  width: 80px;
+  height: 80px;
+ }
+ 75%{
+  background-color: lightcyan;
+  width: 150px;
+  height: 130px;
+ }
+ 100%{
+  background-color: darkblue;
+  width: 100px;
+  height: 50px;
+ }
+
+}
+
+
+
+.animation-parent2{
+  width: 300px;
+  height:280px;
+  background-color: darkorange;
+  position: relative;
+}
+
+.animation2{
+  width: 100px;
+  height: 100px;
+  background-color: darkgreen;
+  border-radius: 50%;
+  position: absolute;
+ animation-name: roundss;
+ animation-duration: 10s;
+ animation-iteration-count: infinite;
+ animation-timing-function: ease-in-out;
+}
+
+@keyframes roundss{
+ 0%{
+  left: 0;
+  right: 0;
+ }
+20%{
+  left: 200px;
+  top: 0;
+ }
+40%{
+ left: 200px;
+  top: 190px;
+  right: 0;
+ }
+ 
+
+60%{
+ right: 200px;
+ top: 190px;
+bottom: 0;
+left: 0;
+ }
+80%{
+ bottom: 190px;
+left: 0;
+right: 200px;
+top: 0;
+ }
+ 100%{
+  left: 0;
+  top: 0;
+ }
+}

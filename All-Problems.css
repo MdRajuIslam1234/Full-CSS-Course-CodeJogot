@@ -1,0 +1,117 @@
+/* problem 1 solved, sticky property */
+
+.sticky1{
+  background-color: aqua;
+  width: 400px;
+  height: 200px;
+  position: relative;
+  top: 5px;
+  left: 15px;
+}
+
+.sticky2{
+  background-color: red;
+  width: 450px;
+  height: 100px;
+  position: sticky;
+  top: 100px;
+
+}
+.stick3{
+  width: 100px;
+  height: 100px;
+  background-color: aqua;
+  position: sticky;
+  top: 100px;
+  left: 100px;
+  
+}
+
+
+/* problem 2 align content  solved*/
+
+ .align-content{
+  width: 500px;
+  height: 300px;
+  background-color: red;
+  display: flex;
+ flex-wrap: wrap;
+ gap: 5px;
+ align-items:center;
+ align-content:center;
+}
+
+.child{
+  width: 70px;
+  height: 60px;
+  background-color: palegoldenrod;
+}
+
+
+
+/* transform style property problem*/
+
+
+
+
+
+/*projects 2 of github documentation.*/
+
+
+
+/* usign float property  */
+
+.main-container{
+  width: 100vw;
+  height: 100vh;
+}
+
+.parent{
+  width: 100vw;
+  height: 80%;
+  overflow: hidden;
+}
+.div1{
+  width: 35%;
+  height: 60%;
+  background-color: blue;
+  float: left;
+}
+
+.div2{
+  width: 35%;
+  height: 70%;
+  background-color: green;
+  float: left;
+}
+
+.div3{
+  width: 30%;
+  height: 100%;
+  background-color: darkorange;
+  float: left;
+}
+.div4{
+  width: 35%;
+  height:20% ;
+  background-color: tomato;
+  float:left;
+}
+.div5{
+  width: 70%;
+  height:31% ;
+  background-color:navy;
+  float:left;
+}
+.margin{
+  margin-top: -240px;
+}
+.margi{
+  margin-top: -160px;
+}
+
+.div6{
+  width: 100vw;
+  height: 20%;
+  background-color: red;
+}

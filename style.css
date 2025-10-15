@@ -1,0 +1,283 @@
+/* chapter 6 in below
+
+/* CSS Syntex in below */
+div{
+  /* declaration */
+  color:purple;
+}
+
+/* CSS Colors in below */
+
+span{
+  color:purple;
+ color: rgb(255, 0, 0); /* Pure red */
+color: rgb(0, 255, 0); /* Pure green */
+color: rgb(0, 0, 255); /* Pure blue */
+color: rgb(128, 128, 0); /* Medium intensity yellow-green */
+color: rgb(255, 255, 255); /* Coral color */
+}
+span{
+  color: rgba(255, 0, 0, 0.5); /* Semi-transparent red */
+color: rgba(0, 255, 0, 0.75); /* Semi-transparent green */
+color: rgba(0, 0, 255, 0.25); /* Semi-transparent blue */
+color: #AAFFBB;
+color: hsl(120, 60%, 70%);
+color: hsla(0, 70%, 60%, 0.9);
+}
+
+
+/* Chapter 7 in below */
+
+#bc{
+  background-color: purple;
+}
+
+#opacity{
+  margin-bottom: 5px;
+  width: 100px;
+  height: 100px;
+  background-color: green;
+  opacity:0.3;
+}
+
+#rgba{
+    width: 100px;
+  height: 100px;
+  background-color: rgba(0, 255, 0, 0.3);
+}
+
+/* Useful background property */
+#backgroundimage{
+  color: whitesmoke;
+  width: 700px;
+  height: 400px;
+  background-image: url("Image/images\ \(2\).jpeg") ;
+  background-repeat: repeat-x;
+  background-repeat: repeat-y;
+  background-repeat:space;
+
+  background-position: right top;
+  background-position:bottom center;
+  background-position: left top;
+
+  background-attachment:scroll;
+  background-attachment:fixed;
+}
+
+/* background sorthand property */
+
+body{
+  background:white url("Image/lush-autumn-forest-reflections-in-calm-waters-of-serene-lake-at-dawn-photo.jpeg" ) no-repeat fixed right top ;
+}
+
+/* CSS Border */
+
+#parent{
+  width: 400px;
+  height: 300px;
+  background-color: purple;
+  border: 30px solid black;
+  border-top-style: dotted;
+  border-left-style: dashed;
+  border-bottom-style:double;
+  border-right-style:inherit;
+  /* sorthand property */
+  border-style: dotted;
+  border-style:dotted groove outset inset ;
+ border-bottom-width: 40px;
+ border-width: 30px 20px 15px 5px;
+ border-bottom-color: rgb(255, 0, 0);
+ border-color: green lightgoldenrodyellow;
+ border-bottom-left-radius: 50%;
+ border-radius: 60px 40px 50%;
+ /* sorthand property */
+ border-bottom: 30px dashed powderblue;
+ border: 40px dotted red;
+} 
+
+/* CSS Margin and Padding And width ,height */
+
+#parents{
+  width: 500px;
+  height: 450px;
+  background-color: lightcoral;
+  border: 3px solid red;
+}
+#div1,#div2{
+  width: 100px;
+  height: 100px;
+  background-color: yellow;
+  border: 3px solid black;
+  float: left;
+  margin: 30px;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+#div1{
+  box-sizing:border-box;
+}
+
+#div2{
+  box-sizing: content-box;
+}
+
+
+/* Chapter 8 in below */
+
+/* CSS Out line */
+
+#outline{
+  margin-bottom: 5px;
+  margin-left: 100px;
+  width: 200px;
+  height: 200px;
+  background-color: #f3a683;
+  border: 2px solid green;
+  box-sizing: border-box;
+}
+  #outline{
+ outline-style: dotted ;
+ outline-color: lightcoral;
+ outline-width: 10px;
+ outline-width:thin;
+ outline-offset: 10px;
+ /* sorthand property */
+outline: 2px dotted red;
+  }
+
+  #outline2{
+    
+    margin-left: 30px;
+    border: 2px solid black;
+    outline: 3px solid purple;
+    outline-offset: 15px;
+
+  }
+
+  /* CSS Text */
+
+  /* CSS Text Align & Vertical Align Property */
+
+  #text-align{
+    text-align:start;
+    text-align:justify ;
+    text-align-last:center;
+  }
+
+  #verticalalign{
+    font-size: 15px;
+    vertical-align: top;
+    vertical-align: sub;
+    vertical-align:baseline;
+    vertical-align: text-top;
+    vertical-align: -webkit-baseline-middle;
+  }
+  
+  /* CSS Text Decoration Property */
+
+  #Textdecoration{
+    text-decoration:line-through ;
+    text-decoration:overline;
+    text-decoration: overline underline line-through dashed;
+  }
+
+#Textdecoration{
+  text-decoration-line: overline;
+  text-decoration-color: #f3a683;
+  text-decoration-style: wavy;
+  text-decoration-thickness: 5px;
+  /* text-decoration sorthand property */
+  text-decoration: underline blue double 5px ;
+}
+   
+/* Text Transform Property */
+
+#text-transform{
+text-transform: capitalize;
+text-transform: lowercase;
+text-transform:uppercase;
+}
+
+/* Text Spacing */
+
+#text-spacing{
+  text-indent: 100px;
+  letter-spacing: 5px;
+  line-height: 30px;
+  word-spacing: 40px;
+  white-space:nowrap;
+  white-space:wrap;
+}
+
+/* Text Shadow Property */
+
+#shadow{
+  font-size: 30px;
+  text-shadow:2px 3px ;
+  text-shadow: 2px 5px red;
+  text-shadow: 3px 6px 7px blue;
+  color: white;
+   /* for adding multiple color  */
+  text-shadow: 1px 1px 2px black, 0 0px 25px blue, 0 0 5px darkblue ;
+} 
+
+
+/* CSS Fonts */
+
+
+#font-family{
+
+   font-family: "Times New Roman", Times, serif;
+   font-family:Arial, Helvetica, sans-serif;
+   font-family:'Courier New', Courier, monospace;
+  
+  font-family: "Lucida Console", "Courier New", monospace;
+  font-family:Lucida Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+ font-family:sans-serif;
+ font-family:Garamond   ;
+
+}
+
+/* Some Font Properties */
+
+#font-family{
+  font-style:oblique;
+  font-style: italic;
+  font-variant: small-caps;
+  font-weight:bold;
+  font-size: 20px;
+  line-height: 15px;
+  font-family: 'Courier New', Courier, monospace;
+  /* Font Shortand Property */
+font: italic small-caps bold 12px Georgia, serif;
+}
+
+/* কিভাবে Google Font ব্যবহার করতে হয় */
+
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+
+#google-font{
+font-family: "Permanent Marker", cursive; 
+   font-weight: 400;
+  font-style: normal;
+}
+
+
+#google-fonts{
+   font-family: "Roboto Mono", monospace;
+   font-size: 20px;
+   font-weight: lighter;
+   font-style: italic;
+   font-variant: small-caps;
+  
+}
+
+.font-effect-fire{
+   font-family: "Sofia", sans-serif;
+   font-size: 30px;
+}
+
+/* CSS Icons */
+
+/* icon ar kaj sudhu html a korchi tai akhane empty ache. */
